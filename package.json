@@ -1,0 +1,24 @@
+{
+  "name": "sentinelstream",
+  "version": "1.0.0",
+  "description": "Production-grade Video Upload, Sensitivity Processing, and Streaming Application",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k --raw \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "lint": "npm --prefix server run lint",
+    "test": "npm --prefix server test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
