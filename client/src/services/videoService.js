@@ -58,12 +58,14 @@ export const videoService = {
   
   // Get stream URL
   getStreamUrl(id) {
-    return `/api/videos/${id}/stream`
+    const baseUrl = import.meta.env.VITE_API_URL || ''
+    return `${baseUrl}/api/videos/${id}/stream`
   },
   
   // Get thumbnail URL
   getThumbnailUrl(id) {
-    return `/api/videos/${id}/thumbnail`
+    const baseUrl = import.meta.env.VITE_API_URL || ''
+    return `${baseUrl}/api/videos/${id}/thumbnail`
   }
 }
 
